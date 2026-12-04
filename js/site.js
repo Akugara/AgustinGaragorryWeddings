@@ -47,6 +47,19 @@
     }
     $$('[data-consent-open]').forEach(function (b) { b.addEventListener('click', showBanner); });
 
+    /* ---------- Language switch ---------- */
+    var langSwitch = $('[data-lang-switch]');
+    if (langSwitch) {
+        var path = window.location.pathname;
+        var target;
+        if (path === '/fi' || path.indexOf('/fi/') === 0) {
+            target = path.replace(/^\/fi(\/|$)/, '/');
+        } else {
+            target = '/fi' + (path === '/' ? '/' : path);
+        }
+        langSwitch.setAttribute('href', target);
+    }
+
     /* ---------- Header ---------- */
     var header = $('#site-header');
     var toggle = $('.nav-toggle');
