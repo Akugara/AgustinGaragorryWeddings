@@ -1,17 +1,227 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://agustingaragorryweddings.com/</loc><lastmod>2026-12-04</lastmod><priority>1.0</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/weddings.html</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/contact.html</loc><lastmod>2026-12-04</lastmod><priority>0.9</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/aboutme.html</loc><lastmod>2026-12-04</lastmod><priority>0.8</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/sebastian-ilona.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/donato-chiara.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/martin-maite.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/eduard-johana.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/joanne-walter.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/matias-aurora.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/mogjad-aapeli.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/mikko-irene.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/tiia-micke.html</loc><lastmod>2026-12-04</lastmod><priority>0.7</priority></url>
-  <url><loc>https://agustingaragorryweddings.com/privacy.html</loc><lastmod>2026-12-04</lastmod><priority>0.2</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://agustingaragorryweddings.com/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/weddings.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/weddings.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/weddings.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/weddings.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/weddings.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/weddings.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/weddings.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/weddings.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/contact.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/contact.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/contact.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/contact.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/contact.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/aboutme.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/aboutme.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/aboutme.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/aboutme.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/aboutme.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/aboutme.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/aboutme.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/aboutme.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/sebastian-ilona.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/sebastian-ilona.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/sebastian-ilona.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/sebastian-ilona.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/sebastian-ilona.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/sebastian-ilona.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/sebastian-ilona.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/sebastian-ilona.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/donato-chiara.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/donato-chiara.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/donato-chiara.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/donato-chiara.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/donato-chiara.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/donato-chiara.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/donato-chiara.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/donato-chiara.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/martin-maite.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/martin-maite.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/martin-maite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/martin-maite.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/martin-maite.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/martin-maite.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/martin-maite.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/martin-maite.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/eduard-johana.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/eduard-johana.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/eduard-johana.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/eduard-johana.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/eduard-johana.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/eduard-johana.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/eduard-johana.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/eduard-johana.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/joanne-walter.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/joanne-walter.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/joanne-walter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/joanne-walter.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/joanne-walter.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/joanne-walter.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/joanne-walter.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/joanne-walter.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/matias-aurora.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/matias-aurora.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/matias-aurora.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/matias-aurora.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/matias-aurora.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/matias-aurora.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/matias-aurora.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/matias-aurora.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/mogjad-aapeli.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/mogjad-aapeli.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/mogjad-aapeli.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/mogjad-aapeli.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/mogjad-aapeli.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/mogjad-aapeli.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/mogjad-aapeli.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/mogjad-aapeli.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/mikko-irene.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/mikko-irene.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/mikko-irene.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/mikko-irene.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/mikko-irene.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/mikko-irene.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/mikko-irene.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/mikko-irene.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/tiia-micke.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/tiia-micke.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/tiia-micke.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/tiia-micke.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/tiia-micke.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/tiia-micke.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/tiia-micke.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/tiia-micke.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/privacy.html" />
+  </url>
+  <url>
+    <loc>https://agustingaragorryweddings.com/fi/privacy.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agustingaragorryweddings.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="fi" href="https://agustingaragorryweddings.com/fi/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agustingaragorryweddings.com/privacy.html" />
+  </url>
 </urlset>
