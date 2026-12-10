@@ -488,41 +488,49 @@ body[data-hero] .site-header:not(.is-scrolled):not(.is-open) .brand img { filter
 .contact-side dd a:hover { border-color: var(--ink); }
 @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } .contact-side { position: static; } }
 
-.form { background: #fff; border: 1px solid var(--line); padding: clamp(2.4rem, 4vw, 5rem); }
+.form { background: transparent; border: 0; padding: 0; }
 .form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.4rem; }
 @media (max-width: 640px) { .form__row { grid-template-columns: 1fr; } }
-.field { margin-bottom: 2.8rem; min-width: 0; }
+.field { margin-bottom: 3.2rem; min-width: 0; }
 .field > label, .field > legend, .field-label {
     display: block; margin-bottom: 1rem; padding: 0;
     font: 500 1.1rem var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink);
 }
 .field .opt { font-weight: 400; color: #6b645b; letter-spacing: 0.1em; text-transform: none; margin-left: 0.6rem; }
-.field input[type="text"], .field input[type="email"], .field input[type="tel"], .field input[type="date"], .field textarea {
-    width: 100%; padding: 1.4rem 1.6rem;
+.field input[type="text"], .field input[type="email"], .field input[type="tel"], .field input[type="date"] {
+    width: 100%; padding: 1rem 0;
     font: 400 2rem/1.4 var(--serif); color: var(--ink);
-    background: var(--paper); border: 1px solid rgba(22,19,15,0.28); border-radius: 0;
-    transition: border-color 0.25s, background 0.25s;
+    background: transparent; border: 0; border-bottom: 1px solid rgba(22,19,15,0.28); border-radius: 0;
+    transition: border-color 0.25s;
 }
-.field textarea { min-height: 16rem; resize: vertical; }
-.field input:focus, .field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--ink); background: #fff; }
+.field textarea {
+    width: 100%; min-height: 12rem; resize: vertical; padding: 1.2rem 0;
+    font: 400 2rem/1.5 var(--serif); color: var(--ink);
+    background: transparent; border: 0;
+    border-top: 1px solid rgba(22,19,15,0.28); border-bottom: 1px solid rgba(22,19,15,0.28); border-radius: 0;
+    transition: border-color 0.25s;
+}
+.field input:focus, .field textarea:focus { outline: none; border-color: var(--ink); }
+.field input:focus-visible, .field textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .field .hint { margin: 0.8rem 0 0; font: 400 1.3rem/1.5 var(--sans); color: #6b645b; }
 fieldset.field { border: 0; padding: 0; margin-inline: 0; }
-.pills { display: flex; flex-wrap: wrap; gap: 1rem; }
+.pills { display: flex; flex-wrap: wrap; gap: 0.6rem 2.6rem; }
 .pills input { position: absolute; opacity: 0; pointer-events: none; }
 .pills label {
-    padding: 0.9rem 1.6rem; border: 1px solid rgba(22,19,15,0.28); cursor: pointer;
-    font: 400 1.8rem var(--serif); color: var(--ink-soft);
+    padding: 0.3rem 0; border: 0; border-bottom: 1px solid transparent; cursor: pointer;
+    font: 400 1.8rem var(--serif); color: var(--ink-faint);
     transition: color 0.25s, border-color 0.25s;
 }
-.pills label:hover { border-color: var(--ink); color: var(--ink); }
+.pills label:hover { color: var(--ink); }
 .pills input:checked + label { color: var(--ink); border-color: var(--ink); font-style: italic; }
 .pills input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 2px; }
 .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
-.form__foot { display: flex; align-items: center; gap: 2.4rem; flex-wrap: wrap; margin-top: 1rem; }
+.form__foot { display: flex; align-items: center; gap: 2.4rem; flex-wrap: wrap; margin-top: 1.6rem; }
 .form__status { margin: 0; font: 400 1.5rem/1.5 var(--sans); }
 .form__status.is-error { color: #a3271b; }
 .form__status.is-ok { color: #2c6b3a; }
 .form__legal { margin: 2.4rem 0 0; font: 400 1.3rem/1.6 var(--sans); color: #6b645b; }
+@media (max-width: 900px) { .form { border-top: 1px solid var(--line); padding-top: clamp(3rem, 6vw, 5rem); } }
 
 /* intl-tel-input: match our inputs */
 .iti { width: 100%; display: block; }
