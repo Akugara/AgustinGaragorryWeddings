@@ -147,6 +147,55 @@
         window.Fancybox.bind('[data-fancybox="gallery"]', {});
     }
 
+    /* ---------- Package rail (pricing page: which package is in view, and that more follow) ---------- */
+    var rail = $('.package-rail');
+    var packages = $$('.package');
+    if (rail && packages.length && 'IntersectionObserver' in window) {
+        var railItems = $$('li', rail);
+        var setActive = function (idx) {
+            railItems.forEach(function (li, i) { li.classList.toggle('is-active', i === idx); });
+        };
+        var activeIO = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+                if (en.isIntersecting) setActive(packages.indexOf(en.target));
+            });
+        }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+        packages.forEach(function (p) { activeIO.observe(p); });
+
+        var section = $('.packages');
+        if (section) {
+            var visIO = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) { rail.classList.toggle('is-visible', en.isIntersecting); });
+            }, { threshold: 0 });
+            visIO.observe(section);
+        }
+
+        // Each rail item switches to light on its own, based on what sits behind its own row
+        var photos = $$('.package__photo');
+        var checkPhotoOverlap = function () {
+            railItems.forEach(function (node) {
+                var r = node.getBoundingClientRect();
+                var mid = r.top + r.height / 2;
+                var onPhoto = photos.some(function (p) {
+                    var pr = p.getBoundingClientRect();
+                    return mid >= pr.top && mid <= pr.bottom;
+                });
+                node.classList.toggle('on-photo', onPhoto);
+            });
+        };
+        var rafPending = false;
+        var scheduleCheck = function () {
+            if (rafPending) return;
+            rafPending = true;
+            requestAnimationFrame(function () { rafPending = false; checkPhotoOverlap(); });
+        };
+        window.addEventListener('scroll', scheduleCheck, { passive: true });
+        window.addEventListener('resize', scheduleCheck);
+        scheduleCheck();
+
+        setActive(0);
+    }
+
     /* ---------- Footer year ---------- */
     $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
