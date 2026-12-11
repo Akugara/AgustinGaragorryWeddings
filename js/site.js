@@ -7,9 +7,8 @@
     var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ---------- Analytics (Google Analytics + Google Ads via GTM, only after consent) ---------- */
+    /* ---------- Analytics (Google Analytics, consent-gated) + Google Ads (Consent Mode) ---------- */
     var GA_ID = 'G-ZQFTGYDECC';
-    var GTM_ID = 'GTM-WLZXJL87';
     var CONSENT_KEY = 'ag-consent';
 
     function readConsent() {
@@ -21,39 +20,36 @@
     function loadAnalytics() {
         if (window.__gaLoaded) return;
         window.__gaLoaded = true;
-        window.dataLayer = window.dataLayer || [];
-        window.gtag = function () { window.dataLayer.push(arguments); };
-        window.gtag('js', new Date());
         window.gtag('config', GA_ID, { anonymize_ip: true });
         var s = document.createElement('script');
         s.async = true;
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
         document.head.appendChild(s);
     }
-    function loadGTM() {
-        if (window.__gtmLoaded) return;
-        window.__gtmLoaded = true;
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
-        document.head.appendChild(s);
+    function updateAdsConsent(granted) {
+        if (!window.gtag) return;
+        var state = granted ? 'granted' : 'denied';
+        window.gtag('consent', 'update', {
+            'ad_storage': state,
+            'ad_user_data': state,
+            'ad_personalization': state,
+            'analytics_storage': state
+        });
     }
 
     var banner = $('#consent');
     function showBanner() { if (banner) { banner.hidden = false; } }
     function hideBanner() { if (banner) { banner.hidden = true; } }
 
-    if (readConsent() === 'granted') { loadAnalytics(); loadGTM(); }
+    if (readConsent() === 'granted') { loadAnalytics(); updateAdsConsent(true); }
     else if (readConsent() === null) { showBanner(); }
 
     if (banner) {
         $('[data-consent="accept"]', banner).addEventListener('click', function () {
-            writeConsent('granted'); loadAnalytics(); loadGTM(); hideBanner();
+            writeConsent('granted'); loadAnalytics(); updateAdsConsent(true); hideBanner();
         });
         $('[data-consent="decline"]', banner).addEventListener('click', function () {
-            writeConsent('denied'); hideBanner();
+            writeConsent('denied'); updateAdsConsent(false); hideBanner();
         });
     }
     $$('[data-consent-open]').forEach(function (b) { b.addEventListener('click', showBanner); });

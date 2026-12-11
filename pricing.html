@@ -82,7 +82,19 @@
 }
     </script>
     <!-- @include head-assets -->
-<script>document.documentElement.classList.add('js');</script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+      });
+      gtag('js', new Date());
+    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLZXJL87"></script>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat.woff2" crossorigin>
@@ -368,7 +380,7 @@
 </div>
 
 <div class="consent" id="consent" role="dialog" aria-label="Cookie consent" hidden>
-    <p>I use Google Analytics and Google Ads to understand how visitors use this site and whether my ads are working. They only run if you say yes. See the <a href="privacy.html">privacy page</a> for details.</p>
+    <p>I use Google Analytics and Google Ads to understand how visitors use this site and whether my ads are working. Full tracking only starts if you say yes. See the <a href="privacy.html">privacy page</a> for details.</p>
     <div class="consent__actions">
         <button class="btn" type="button" data-consent="accept">Accept</button>
         <button class="btn btn--outline" type="button" data-consent="decline">Decline</button>

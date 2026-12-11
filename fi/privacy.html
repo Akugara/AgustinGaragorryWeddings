@@ -37,7 +37,19 @@
 }
     </script>
     <!-- @include head-assets -->
-<script>document.documentElement.classList.add('js');</script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+      });
+      gtag('js', new Date());
+    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLZXJL87"></script>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat.woff2" crossorigin>
@@ -87,7 +99,7 @@
     <p>Säilytän yhteydenottoja niin pitkään kuin on tarpeen niiden käsittelemiseksi, varauksen toteuttamiseksi ja lakisääteisten velvoitteiden, kuten kirjanpidon, täyttämiseksi. Voit pyytää minua poistamaan yhteydenottosi milloin tahansa.</p>
 
     <h2>Analytiikka ja evästeet</h2>
-    <p>Tämä sivusto käyttää Google Analyticsia ymmärtääkseen, mitkä sivut ovat hyödyllisiä, ja Google Adsia (Google Tag Managerin kautta) mittaamaan, johtavatko mainokseni yhteydenottolomakkeen lähettämiseen. Molemmat ovat <strong>oletuksena pois päältä</strong>: ne latautuvat vain, jos painat evästeilmoituksessa &ldquo;Hyväksy&rdquo;, ja ennen sitä mitään ei lähetetä Googlelle. Voit muuttaa valintaasi milloin tahansa alatunnisteen &ldquo;Evästeasetukset&rdquo;-linkistä.</p>
+    <p>Tämä sivusto käyttää Google Analyticsia ymmärtääkseen, mitkä sivut ovat hyödyllisiä, ja Google Adsia (Google Tag Managerin kautta) mittaamaan, johtavatko mainokseni yhteydenottolomakkeen lähettämiseen. Google Analytics on <strong>oletuksena pois päältä</strong> ja latautuu vain, jos painat evästeilmoituksessa &ldquo;Hyväksy&rdquo;. Google Ads -tagi latautuu joka käynnillä, jotta Google voi mitata mainosten kokonaistehoa, mutta se käynnistyy yksityisyyttä suojaavassa tilassa: evästeitä ei aseteta eikä mitään yhdistetä sinuun henkilökohtaisesti ennen kuin painat &ldquo;Hyväksy&rdquo;. Voit muuttaa valintaasi milloin tahansa alatunnisteen &ldquo;Evästeasetukset&rdquo;-linkistä.</p>
     <p>Fontit on isännöity tällä sivustolla. Yhteydenottosivun puhelinnumerokenttä latautuu pienen skriptin jsDelivr CDN:stä, ja sivusto on isännöity Vercelissä, joten näiden palveluntarjoajien IP-osoitteesi voi näkyä sivua latailtaessa, kuten millä tahansa verkkosivustolla.</p>
 
     <h2>Oikeutesi</h2>
@@ -147,7 +159,7 @@
 </div>
 
 <div class="consent" id="consent" role="dialog" aria-label="Evästesuostumus" hidden>
-    <p>Käytän Google Analyticsia ja Google Adsia ymmärtääkseni, miten kävijät käyttävät tätä sivustoa ja toimivatko mainokseni. Ne toimivat vain, jos annat suostumuksesi. Katso lisätietoja <a href="privacy.html">tietosuojasivulta</a>.</p>
+    <p>Käytän Google Analyticsia ja Google Adsia ymmärtääkseni, miten kävijät käyttävät tätä sivustoa ja toimivatko mainokseni. Täysi seuranta käynnistyy vain, jos annat suostumuksesi. Katso lisätietoja <a href="privacy.html">tietosuojasivulta</a>.</p>
     <div class="consent__actions">
         <button class="btn" type="button" data-consent="accept">Hyväksy</button>
         <button class="btn btn--outline" type="button" data-consent="decline">Hylkää</button>

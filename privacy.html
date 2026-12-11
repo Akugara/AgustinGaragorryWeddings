@@ -37,7 +37,19 @@
 }
     </script>
     <!-- @include head-assets -->
-<script>document.documentElement.classList.add('js');</script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+      });
+      gtag('js', new Date());
+    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLZXJL87"></script>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat.woff2" crossorigin>
@@ -87,7 +99,7 @@
     <p>I keep inquiries for as long as needed to handle them, to fulfil a booking, and to meet legal obligations such as bookkeeping. You can ask me to delete your inquiry at any time.</p>
 
     <h2>Analytics and cookies</h2>
-    <p>This site uses Google Analytics to understand which pages are useful, and Google Ads (via Google Tag Manager) to measure whether my ads lead to someone sending the contact form. Both are <strong>off by default</strong>: they only load if you press &ldquo;Accept&rdquo; in the cookie notice, and nothing is sent to Google before that. You can change your choice at any time with the &ldquo;Cookie settings&rdquo; link in the footer.</p>
+    <p>This site uses Google Analytics to understand which pages are useful, and Google Ads (via Google Tag Manager) to measure whether my ads lead to someone sending the contact form. Google Analytics is <strong>off by default</strong> and only loads if you press &ldquo;Accept&rdquo; in the cookie notice. The Google Ads tag loads on every visit so Google can measure overall ad performance, but it starts in a privacy-safe mode: no cookies are set and nothing is linked to you personally until you press &ldquo;Accept&rdquo;. You can change your choice at any time with the &ldquo;Cookie settings&rdquo; link in the footer.</p>
     <p>Fonts are hosted on this site. The phone-number field on the contact page loads a small script from the jsDelivr CDN, and the site is hosted on Vercel, so those providers may see your IP address when you load a page, as with any website.</p>
 
     <h2>Your rights</h2>
@@ -147,7 +159,7 @@
 </div>
 
 <div class="consent" id="consent" role="dialog" aria-label="Cookie consent" hidden>
-    <p>I use Google Analytics and Google Ads to understand how visitors use this site and whether my ads are working. They only run if you say yes. See the <a href="privacy.html">privacy page</a> for details.</p>
+    <p>I use Google Analytics and Google Ads to understand how visitors use this site and whether my ads are working. Full tracking only starts if you say yes. See the <a href="privacy.html">privacy page</a> for details.</p>
     <div class="consent__actions">
         <button class="btn" type="button" data-consent="accept">Accept</button>
         <button class="btn btn--outline" type="button" data-consent="decline">Decline</button>

@@ -82,7 +82,19 @@
 }
     </script>
     <!-- @include head-assets -->
-<script>document.documentElement.classList.add('js');</script>
+<script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+      });
+      gtag('js', new Date());
+    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WLZXJL87"></script>
+    <script>document.documentElement.classList.add('js');</script>
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preload" as="font" type="font/woff2" href="/fonts/cormorant-garamond.woff2" crossorigin>
     <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat.woff2" crossorigin>
@@ -368,7 +380,7 @@
 </div>
 
 <div class="consent" id="consent" role="dialog" aria-label="Evästesuostumus" hidden>
-    <p>Käytän Google Analyticsia ja Google Adsia ymmärtääkseni, miten kävijät käyttävät tätä sivustoa ja toimivatko mainokseni. Ne toimivat vain, jos annat suostumuksesi. Katso lisätietoja <a href="privacy.html">tietosuojasivulta</a>.</p>
+    <p>Käytän Google Analyticsia ja Google Adsia ymmärtääkseni, miten kävijät käyttävät tätä sivustoa ja toimivatko mainokseni. Täysi seuranta käynnistyy vain, jos annat suostumuksesi. Katso lisätietoja <a href="privacy.html">tietosuojasivulta</a>.</p>
     <div class="consent__actions">
         <button class="btn" type="button" data-consent="accept">Hyväksy</button>
         <button class="btn btn--outline" type="button" data-consent="decline">Hylkää</button>
