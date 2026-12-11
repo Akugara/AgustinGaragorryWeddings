@@ -92,6 +92,8 @@
         }).then(function (res) {
             if (!res.ok) throw new Error('Form submission failed');
             setStatus('Thank you! Your message has been sent. I will get back to you soon :)', 'ok');
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: 'contact_form_submit' });
             form.reset();
             if (iti) iti.setCountry('fi');
             submitBtn.textContent = 'Sent';

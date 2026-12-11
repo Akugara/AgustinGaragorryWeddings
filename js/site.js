@@ -7,8 +7,9 @@
     var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
     var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ---------- Analytics (Google Analytics, only after consent) ---------- */
+    /* ---------- Analytics (Google Analytics + Google Ads via GTM, only after consent) ---------- */
     var GA_ID = 'G-ZQFTGYDECC';
+    var GTM_ID = 'GTM-WLZXJL87';
     var CONSENT_KEY = 'ag-consent';
 
     function readConsent() {
@@ -29,17 +30,27 @@
         s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
         document.head.appendChild(s);
     }
+    function loadGTM() {
+        if (window.__gtmLoaded) return;
+        window.__gtmLoaded = true;
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+        document.head.appendChild(s);
+    }
 
     var banner = $('#consent');
     function showBanner() { if (banner) { banner.hidden = false; } }
     function hideBanner() { if (banner) { banner.hidden = true; } }
 
-    if (readConsent() === 'granted') { loadAnalytics(); }
+    if (readConsent() === 'granted') { loadAnalytics(); loadGTM(); }
     else if (readConsent() === null) { showBanner(); }
 
     if (banner) {
         $('[data-consent="accept"]', banner).addEventListener('click', function () {
-            writeConsent('granted'); loadAnalytics(); hideBanner();
+            writeConsent('granted'); loadAnalytics(); loadGTM(); hideBanner();
         });
         $('[data-consent="decline"]', banner).addEventListener('click', function () {
             writeConsent('denied'); hideBanner();
